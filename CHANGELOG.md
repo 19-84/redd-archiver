@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+- **Floo deployment guide** (`docs/FLOO_DEPLOYMENT.md`): run the search
+  server in dynamic mode on Floo hosting against managed PostgreSQL via
+  `DATABASE_URL`, linked from the README deployment guides.
+
 ### Security
 - Dynamic-mode static-path redirects routed user-controlled URL segments
   (notably the `/<path:subpath>/index.html` catch-all) straight into the
