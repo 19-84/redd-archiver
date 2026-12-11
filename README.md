@@ -93,6 +93,7 @@ reddarc.py --update-status   # audit what has been applied
 - [Tor Hidden Service](docs/TOR_DEPLOYMENT.md) - .onion setup (2 min, no domain needed)
 - [HTTPS Production](QUICKSTART.md#production-https-15-minutes) - Let's Encrypt SSL (15 min)
 - [Static Hosting](docs/STATIC_DEPLOYMENT.md) - GitHub/Codeberg Pages (browse-only)
+- [Floo Deployment](docs/FLOO_DEPLOYMENT.md) - Hosted app with managed PostgreSQL, full search
 - [Docker Reference](docker/README.md) - Complete Docker guide
 
 **→ Operations:**
